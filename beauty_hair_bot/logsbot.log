@@ -1,0 +1,296 @@
+2026-03-19 13:07:41,606 - __main__ - INFO - Бот Beauty Hair запущен!
+2026-03-19 13:07:41,606 - aiogram.dispatcher - INFO - Start polling
+2026-03-19 13:07:47,773 - aiogram.dispatcher - INFO - Run polling for bot @studiobeautyhair_bot id=8776085175 - 'Beauty Hair'
+2026-03-19 13:08:13,943 - aiogram.event - INFO - Update id=912771801 is handled. Duration 5840 ms by bot id=8776085175
+2026-03-19 13:08:18,953 - aiogram.event - INFO - Update id=912771802 is handled. Duration 4751 ms by bot id=8776085175
+2026-03-19 13:08:21,115 - aiogram.event - INFO - Update id=912771803 is handled. Duration 293 ms by bot id=8776085175
+2026-03-19 13:08:23,109 - aiogram.event - INFO - Update id=912771804 is handled. Duration 264 ms by bot id=8776085175
+2026-03-19 13:08:28,561 - aiogram.event - INFO - Update id=912771805 is handled. Duration 4176 ms by bot id=8776085175
+2026-03-19 13:08:33,974 - aiogram.event - INFO - Update id=912771807 is not handled. Duration 5 ms by bot id=8776085175
+2026-03-19 13:08:38,319 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:08:41,034 - aiogram.event - INFO - Update id=912771806 is handled. Duration 10911 ms by bot id=8776085175
+2026-03-19 13:08:43,990 - aiogram.event - INFO - Update id=912771808 is handled. Duration 339 ms by bot id=8776085175
+2026-03-19 13:08:48,527 - aiogram.event - INFO - Update id=912771809 is handled. Duration 119 ms by bot id=8776085175
+2026-03-19 13:08:58,192 - aiogram.event - INFO - Update id=912771810 is handled. Duration 5361 ms by bot id=8776085175
+2026-03-19 13:09:04,745 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:09:16,294 - aiogram.event - INFO - Update id=912771811 is handled. Duration 15596 ms by bot id=8776085175
+2026-03-19 13:10:02,227 - aiogram.event - INFO - Update id=912771812 is handled. Duration 246 ms by bot id=8776085175
+2026-03-19 13:10:04,384 - aiogram.event - INFO - Update id=912771813 is handled. Duration 237 ms by bot id=8776085175
+2026-03-19 13:10:12,412 - aiogram.event - INFO - Update id=912771814 is handled. Duration 6109 ms by bot id=8776085175
+2026-03-19 13:10:17,589 - aiogram.event - INFO - Update id=912771816 is not handled. Duration 8 ms by bot id=8776085175
+2026-03-19 13:10:22,174 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:10:25,182 - aiogram.event - INFO - Update id=912771815 is handled. Duration 10864 ms by bot id=8776085175
+2026-03-19 13:10:27,115 - aiogram.event - INFO - Update id=912771817 is handled. Duration 233 ms by bot id=8776085175
+2026-03-19 13:10:31,209 - aiogram.event - INFO - Update id=912771818 is handled. Duration 201 ms by bot id=8776085175
+2026-03-19 13:10:43,577 - aiogram.event - INFO - Update id=912771819 is handled. Duration 9585 ms by bot id=8776085175
+2026-03-19 13:10:53,614 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:11:07,799 - aiogram.event - INFO - Update id=912771820 is handled. Duration 19792 ms by bot id=8776085175
+2026-03-19 13:11:37,609 - aiogram.event - INFO - Update id=912771821 is handled. Duration 4860 ms by bot id=8776085175
+2026-03-19 13:11:48,542 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:11:49,217 - aiogram.event - INFO - Update id=912771822 is handled. Duration 9091 ms by bot id=8776085175
+2026-03-19 13:11:49,717 - aiogram.event - INFO - Update id=912771823 is handled. Duration 8859 ms by bot id=8776085175
+2026-03-19 13:11:50,014 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:11:51,063 - aiogram.event - INFO - Update id=912771824 is handled. Duration 9260 ms by bot id=8776085175
+2026-03-19 13:11:55,193 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:11:57,014 - aiogram.event - INFO - Update id=912771825 is handled. Duration 14210 ms by bot id=8776085175
+2026-03-19 13:11:57,907 - aiogram.event - INFO - Update id=912771826 is handled. Duration 14135 ms by bot id=8776085175
+2026-03-19 13:11:58,648 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:12:02,934 - aiogram.event - INFO - Update id=912771827 is handled. Duration 13726 ms by bot id=8776085175
+2026-03-19 13:12:05,996 - aiogram.event - INFO - Update id=912771828 is handled. Duration 11330 ms by bot id=8776085175
+2026-03-19 13:12:08,425 - aiogram.event - INFO - Update id=912771829 is handled. Duration 124 ms by bot id=8776085175
+2026-03-19 13:12:16,472 - aiogram.event - INFO - Update id=912771830 is handled. Duration 203 ms by bot id=8776085175
+2026-03-19 13:12:34,176 - aiogram.event - INFO - Update id=912771831 is handled. Duration 14081 ms by bot id=8776085175
+2026-03-19 13:12:44,839 - aiogram.event - INFO - Update id=912771832 is handled. Duration 7304 ms by bot id=8776085175
+2026-03-19 13:12:59,164 - aiogram.event - INFO - Update id=912771833 is handled. Duration 1071 ms by bot id=8776085175
+2026-03-19 13:13:11,706 - aiogram.event - INFO - Update id=912771834 is handled. Duration 10595 ms by bot id=8776085175
+2026-03-19 13:13:16,753 - aiogram.event - INFO - Update id=912771835 is handled. Duration 275 ms by bot id=8776085175
+2026-03-19 13:13:29,784 - aiogram.event - INFO - Update id=912771836 is handled. Duration 6202 ms by bot id=8776085175
+2026-03-19 13:13:33,656 - aiogram.event - INFO - Update id=912771837 is handled. Duration 790 ms by bot id=8776085175
+2026-03-19 13:13:36,654 - aiogram.event - INFO - Update id=912771838 is handled. Duration 613 ms by bot id=8776085175
+2026-03-19 13:13:44,247 - aiogram.event - INFO - Update id=912771839 is handled. Duration 6052 ms by bot id=8776085175
+2026-03-19 13:13:54,545 - aiogram.event - INFO - Update id=912771840 is handled. Duration 8186 ms by bot id=8776085175
+2026-03-19 13:14:03,596 - aiogram.event - INFO - Update id=912771841 is handled. Duration 6460 ms by bot id=8776085175
+2026-03-19 13:14:41,261 - aiogram.event - INFO - Update id=912771842 is handled. Duration 230 ms by bot id=8776085175
+2026-03-19 13:14:43,327 - aiogram.event - INFO - Update id=912771843 is handled. Duration 240 ms by bot id=8776085175
+2026-03-19 13:14:44,949 - aiogram.event - INFO - Update id=912771844 is handled. Duration 236 ms by bot id=8776085175
+2026-03-19 13:14:56,734 - aiogram.event - INFO - Update id=912771845 is handled. Duration 6758 ms by bot id=8776085175
+2026-03-19 13:16:37,481 - aiogram.event - INFO - Update id=912771846 is handled. Duration 4290 ms by bot id=8776085175
+2026-03-19 13:18:43,278 - aiogram.event - INFO - Update id=912771847 is handled. Duration 6868 ms by bot id=8776085175
+2026-03-19 13:18:44,930 - aiogram.event - INFO - Update id=912771848 is handled. Duration 278 ms by bot id=8776085175
+2026-03-19 13:18:46,148 - aiogram.event - INFO - Update id=912771849 is handled. Duration 322 ms by bot id=8776085175
+2026-03-19 13:18:53,863 - aiogram.event - INFO - Update id=912771850 is handled. Duration 6158 ms by bot id=8776085175
+2026-03-19 13:18:59,426 - aiogram.event - INFO - Update id=912771852 is not handled. Duration 8 ms by bot id=8776085175
+2026-03-19 13:19:11,404 - aiogram.event - INFO - Update id=912771853 is not handled. Duration 9 ms by bot id=8776085175
+2026-03-19 13:19:12,324 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:19:17,266 - aiogram.event - INFO - Update id=912771851 is handled. Duration 22131 ms by bot id=8776085175
+2026-03-19 13:19:19,362 - aiogram.event - INFO - Update id=912771854 is handled. Duration 383 ms by bot id=8776085175
+2026-03-19 13:19:24,126 - aiogram.event - INFO - Update id=912771855 is handled. Duration 856 ms by bot id=8776085175
+2026-03-19 13:19:34,167 - aiogram.event - INFO - Update id=912771856 is handled. Duration 8786 ms by bot id=8776085175
+2026-03-19 13:19:45,627 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:19:56,022 - aiogram.event - INFO - Update id=912771857 is handled. Duration 20313 ms by bot id=8776085175
+2026-03-19 13:21:51,530 - aiogram.event - INFO - Update id=912771858 is handled. Duration 11720 ms by bot id=8776085175
+2026-03-19 13:21:53,151 - aiogram.event - INFO - Update id=912771859 is handled. Duration 241 ms by bot id=8776085175
+2026-03-19 13:21:54,418 - aiogram.event - INFO - Update id=912771860 is handled. Duration 267 ms by bot id=8776085175
+2026-03-19 13:22:06,947 - aiogram.event - INFO - Update id=912771861 is handled. Duration 10808 ms by bot id=8776085175
+2026-03-19 13:22:13,880 - aiogram.event - INFO - Update id=912771863 is not handled. Duration 8 ms by bot id=8776085175
+2026-03-19 13:22:20,883 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:22:24,112 - aiogram.event - INFO - Update id=912771862 is handled. Duration 16276 ms by bot id=8776085175
+2026-03-19 13:22:26,622 - aiogram.event - INFO - Update id=912771864 is handled. Duration 291 ms by bot id=8776085175
+2026-03-19 13:22:29,934 - aiogram.event - INFO - Update id=912771865 is handled. Duration 124 ms by bot id=8776085175
+2026-03-19 13:22:44,489 - aiogram.event - INFO - Update id=912771866 is handled. Duration 12903 ms by bot id=8776085175
+2026-03-19 13:22:52,229 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-19 13:23:07,016 - aiogram.event - INFO - Update id=912771867 is handled. Duration 21384 ms by bot id=8776085175
+2026-03-19 13:26:39,210 - aiogram.event - INFO - Update id=912771868 is handled. Duration 732 ms by bot id=8776085175
+2026-03-19 13:26:45,691 - aiogram.event - INFO - Update id=912771869 is handled. Duration 137 ms by bot id=8776085175
+2026-03-19 13:27:14,488 - aiogram.event - INFO - Update id=912771870 is handled. Duration 24238 ms by bot id=8776085175
+2026-03-19 13:27:26,424 - aiogram.event - INFO - Update id=912771871 is handled. Duration 6877 ms by bot id=8776085175
+2026-03-19 13:27:31,889 - aiogram.event - INFO - Update id=912771872 is handled. Duration 3993 ms by bot id=8776085175
+2026-03-19 13:27:46,157 - aiogram.event - INFO - Update id=912771873 is handled. Duration 11566 ms by bot id=8776085175
+2026-03-19 13:27:48,200 - aiogram.event - INFO - Update id=912771874 is handled. Duration 606 ms by bot id=8776085175
+2026-03-19 13:27:54,450 - aiogram.event - INFO - Update id=912771875 is handled. Duration 512 ms by bot id=8776085175
+2026-03-19 13:36:47,327 - aiogram.event - INFO - Update id=912771876 is handled. Duration 1586 ms by bot id=8776085175
+2026-03-19 13:43:44,795 - aiogram.event - INFO - Update id=912771877 is handled. Duration 3133 ms by bot id=8776085175
+2026-03-19 13:56:48,274 - aiogram.event - INFO - Update id=912771878 is handled. Duration 203 ms by bot id=8776085175
+2026-03-19 13:56:51,959 - aiogram.event - INFO - Update id=912771879 is handled. Duration 232 ms by bot id=8776085175
+2026-03-19 15:10:23,078 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-19 15:10:23,081 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8776085175)
+2026-03-19 16:13:23,962 - services.reminders - ERROR - Error fetching bookings for reminders: ('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))
+2026-03-19 16:13:23,967 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-19 16:13:23,968 - aiogram.dispatcher - WARNING - Sleep for 1.197473 seconds and try again... (tryings = 1, bot id = 8776085175)
+2026-03-19 16:13:38,444 - aiogram.dispatcher - INFO - Connection established (tryings = 2, bot id = 8776085175)
+2026-03-19 16:13:41,594 - aiogram.event - INFO - Update id=912771880 is handled. Duration 3148 ms by bot id=8776085175
+2026-03-19 16:13:51,914 - aiogram.event - INFO - Update id=912771882 is handled. Duration 1200 ms by bot id=8776085175
+2026-03-19 16:14:05,914 - aiogram.event - INFO - Update id=912771883 is not handled. Duration 2 ms by bot id=8776085175
+2026-03-19 16:14:05,914 - aiogram.event - ERROR - Cause exception while process update id=912771883 by bot id=8776085175
+AttributeError: 'NoneType' object has no attribute 'strip'
+Traceback (most recent call last):
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\Desktop\V\beauty_hair_bot\middlewares\consent.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\Desktop\V\beauty_hair_bot\handlers\admin.py", line 565, in enter_hours_date
+    date = datetime.strptime(message.text.strip(), "%d.%m.%Y")
+                             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'strip'
+2026-03-19 16:18:08,261 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-19 16:18:08,262 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8776085175)
+2026-03-19 16:18:43,894 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8776085175)
+2026-03-19 16:20:51,264 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-19 16:20:51,264 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8776085175)
+2026-03-19 16:21:52,372 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-19 16:21:52,372 - aiogram.dispatcher - WARNING - Sleep for 1.166844 seconds and try again... (tryings = 1, bot id = 8776085175)
+2026-03-19 16:22:12,233 - aiogram.dispatcher - INFO - Connection established (tryings = 2, bot id = 8776085175)
+2026-03-19 16:22:48,464 - aiogram.event - INFO - Update id=912771884 is handled. Duration 36229 ms by bot id=8776085175
+2026-03-19 16:24:34,392 - aiogram.event - INFO - Update id=912771885 is handled. Duration 455 ms by bot id=8776085175
+2026-03-19 16:28:52,262 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-19 16:28:52,262 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8776085175)
+2026-03-19 16:29:03,662 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8776085175)
+2026-03-19 16:32:40,098 - aiogram.event - INFO - Update id=912771886 is not handled. Duration 1 ms by bot id=8776085175
+2026-03-19 16:32:40,098 - aiogram.event - ERROR - Cause exception while process update id=912771886 by bot id=8776085175
+AttributeError: 'NoneType' object has no attribute 'strip'
+Traceback (most recent call last):
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\Desktop\V\beauty_hair_bot\middlewares\consent.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Семен\Desktop\V\beauty_hair_bot\handlers\admin.py", line 565, in enter_hours_date
+    date = datetime.strptime(message.text.strip(), "%d.%m.%Y")
+                             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'strip'
+2026-03-19 16:59:13,958 - aiogram.event - INFO - Update id=912771887 is handled. Duration 420 ms by bot id=8776085175
+2026-03-19 17:24:45,632 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:24:45,632 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8776085175)
+2026-03-19 17:24:50,872 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:24:50,872 - aiogram.dispatcher - WARNING - Sleep for 1.273014 seconds and try again... (tryings = 1, bot id = 8776085175)
+2026-03-19 17:24:56,685 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:24:56,685 - aiogram.dispatcher - WARNING - Sleep for 1.688519 seconds and try again... (tryings = 2, bot id = 8776085175)
+2026-03-19 17:25:03,415 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:25:03,415 - aiogram.dispatcher - WARNING - Sleep for 2.225555 seconds and try again... (tryings = 3, bot id = 8776085175)
+2026-03-19 17:25:10,539 - aiogram.dispatcher - INFO - Connection established (tryings = 4, bot id = 8776085175)
+2026-03-19 17:25:11,001 - aiogram.event - INFO - Update id=912771888 is handled. Duration 461 ms by bot id=8776085175
+2026-03-19 17:25:11,124 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:25:11,124 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8776085175)
+2026-03-19 17:25:13,462 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8776085175)
+2026-03-19 17:25:13,598 - aiogram.event - INFO - Update id=912771889 is handled. Duration 135 ms by bot id=8776085175
+2026-03-19 17:25:19,013 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:25:19,013 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8776085175)
+2026-03-19 17:25:27,271 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:25:27,272 - aiogram.dispatcher - WARNING - Sleep for 1.301601 seconds and try again... (tryings = 1, bot id = 8776085175)
+2026-03-19 17:25:36,830 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:25:36,831 - aiogram.dispatcher - WARNING - Sleep for 1.692271 seconds and try again... (tryings = 2, bot id = 8776085175)
+2026-03-19 17:25:46,722 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:25:46,722 - aiogram.dispatcher - WARNING - Sleep for 2.182179 seconds and try again... (tryings = 3, bot id = 8776085175)
+2026-03-19 17:25:57,216 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:25:57,216 - aiogram.dispatcher - WARNING - Sleep for 2.772180 seconds and try again... (tryings = 4, bot id = 8776085175)
+2026-03-19 17:26:08,239 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:26:08,240 - aiogram.dispatcher - WARNING - Sleep for 3.491806 seconds and try again... (tryings = 5, bot id = 8776085175)
+2026-03-19 17:26:16,969 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:26:16,969 - aiogram.dispatcher - WARNING - Sleep for 4.465025 seconds and try again... (tryings = 6, bot id = 8776085175)
+2026-03-19 17:26:26,534 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:26:26,534 - aiogram.dispatcher - WARNING - Sleep for 5.038257 seconds and try again... (tryings = 7, bot id = 8776085175)
+2026-03-19 17:26:37,185 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:26:37,186 - aiogram.dispatcher - WARNING - Sleep for 4.967360 seconds and try again... (tryings = 8, bot id = 8776085175)
+2026-03-19 17:26:47,263 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:26:47,263 - aiogram.dispatcher - WARNING - Sleep for 4.826992 seconds and try again... (tryings = 9, bot id = 8776085175)
+2026-03-19 17:26:57,303 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:26:57,303 - aiogram.dispatcher - WARNING - Sleep for 4.927345 seconds and try again... (tryings = 10, bot id = 8776085175)
+2026-03-19 17:27:07,712 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:27:07,712 - aiogram.dispatcher - WARNING - Sleep for 5.041819 seconds and try again... (tryings = 11, bot id = 8776085175)
+2026-03-19 17:27:18,095 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:27:18,095 - aiogram.dispatcher - WARNING - Sleep for 5.220108 seconds and try again... (tryings = 12, bot id = 8776085175)
+2026-03-19 17:27:28,632 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:27:28,633 - aiogram.dispatcher - WARNING - Sleep for 5.007525 seconds and try again... (tryings = 13, bot id = 8776085175)
+2026-03-19 17:27:39,581 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-19 17:27:39,581 - aiogram.dispatcher - WARNING - Sleep for 5.111152 seconds and try again... (tryings = 14, bot id = 8776085175)
